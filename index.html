@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musi - Your Music, Your Way</title>
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18V5l12-2v13"></path>
+                    <circle cx="6" cy="18" r="3"></circle>
+                    <circle cx="18" cy="16" r="3"></circle>
+                </svg>
+                <span class="logo-text">Musi</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#" class="nav-link">Log In</a>
+                <button class="btn-signup">Sign Up</button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="hamburger" id="hamburger">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#pricing" class="mobile-link">Pricing</a>
+            <a href="#testimonials" class="mobile-link">Reviews</a>
+            <a href="#" class="mobile-link">Log In</a>
+            <button class="btn-signup-mobile">Sign Up</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Background Image Carousel -->
+        <div class="hero-bg-carousel">
+            <div class="hero-bg-slide active" style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1920&q=80');"></div>
+            <div class="hero-bg-slide" style="background-image: url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1920&q=80');"></div>
+            <div class="hero-bg-slide" style="background-image: url('https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=1920&q=80');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Your music,<br>your way</h1>
+                <p class="hero-subtitle">Try Premium free for 30 days.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">START TRIAL</button>
+                    <button class="btn-secondary">See Plans</button>
+                </div>
+                <p class="hero-terms">
+                    $0.00 for the first month, only $9.99/month after. Offer available to new subscribers only. Terms apply.
+                </p>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder">
+                    <svg class="hero-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                    </svg>
+                    <p class="hero-image-text">Experience Premium Sound</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hero Carousel Indicators -->
+        <div class="hero-carousel-indicators">
+            <button class="hero-indicator active" data-slide="0"></button>
+            <button class="hero-indicator" data-slide="1"></button>
+            <button class="hero-indicator" data-slide="2"></button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="features-container">
+            <h2 class="section-title">With Premium, you're in control</h2>
+            <p class="section-subtitle">
+                Listen to what you want, when you want, even offline. If you love music, you'll love VibeFlow Premium.
+            </p>
+            
+            <div class="features-grid">
+                <div class="feature-card feature-card-1">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <h3 class="feature-title">Download music, listen offline</h3>
+                    <p class="feature-description">
+                        Play VibeFlow wherever you are. Download your favorite albums and playlists to listen offline, without using up your data.
+                    </p>
+                </div>
+
+                <div class="feature-card feature-card-2">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    <h3 class="feature-title">Play any song</h3>
+                    <p class="feature-description">
+                        Never mind the rules. Play exactly what you want to listen to, and when. Shuffle's nice too, when you need it.
+                    </p>
+                </div>
+
+                <div class="feature-card feature-card-3">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                    </svg>
+                    <h3 class="feature-title">No ads, just tracks</h3>
+                    <p class="feature-description">
+                        Enjoy uninterrupted music. No ad breaks, just pure listening pleasure with premium audio quality.
+                    </p>
+                </div>
+
+                <div class="feature-card feature-card-4">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18V5l12-2v13"></path>
+                        <circle cx="6" cy="18" r="3"></circle>
+                        <circle cx="18" cy="16" r="3"></circle>
+                    </svg>
+                    <h3 class="feature-title">Unlimited skips</h3>
+                    <p class="feature-description">
+                        Don't like the track? Just hit next. Skip as many songs as you want, whenever you want.
+                    </p>
+                </div>
+
+                <div class="feature-card feature-card-5">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <h3 class="feature-title">Group Sessions</h3>
+                    <p class="feature-description">
+                        Listen together with friends in real-time, no matter where you are. Control music together.
+                    </p>
+                </div>
+
+                <div class="feature-card feature-card-6">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <h3 class="feature-title">High Quality Audio</h3>
+                    <p class="feature-description">
+                        Experience your music in the highest quality possible. Crystal clear sound for true audiophiles.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="pricing-container">
+            <h2 class="section-title">Find the perfect Premium for you</h2>
+            <p class="section-subtitle">
+                Whether you're a family, student, or just love listening to music, we've got you covered.
+            </p>
+
+            <div class="pricing-grid">
+                <!-- Free Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Free</h3>
+                        <div class="pricing-price">
+                            $0<span class="pricing-period">/month</span>
+                        </div>
+                        <p class="pricing-description">Basic listening</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Play music with ads</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Standard audio quality</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Shuffle play</span>
+                        </li>
+                    </ul>
+                    <button class="btn-pricing">GET FREE</button>
+                </div>
+
+                <!-- Premium Individual -->
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">POPULAR</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Premium Individual</h3>
+                        <div class="pricing-price">
+                            $9.99<span class="pricing-period">/month</span>
+                        </div>
+                        <p class="pricing-description">For one person</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Ad-free music listening</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Download to listen offline</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>High quality audio</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Play songs in any order</span>
+                        </li>
+                    </ul>
+                    <button class="btn-pricing-featured">START TRIAL</button>
+                    <p class="pricing-note">Free for 1 month, cancel anytime</p>
+                </div>
+
+                <!-- Family Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Premium Family</h3>
+                        <div class="pricing-price">
+                            $14.99<span class="pricing-period">/month</span>
+                        </div>
+                        <p class="pricing-description">For up to 6 people</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>All Premium Individual features</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>6 Premium accounts</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Family Mix playlist</span>
+                        </li>
+                        <li class="pricing-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Block explicit music</span>
+                        </li>
+                    </ul>
+                    <button class="btn-pricing">GET FAMILY</button>
+                    <p class="pricing-note">Save 50% compared to individual</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="testimonials-container">
+            <h2 class="section-title">What Our Users Say</h2>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars" id="testimonial-stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text" id="testimonial-text">
+                        "Musi has completely changed how I discover music. The offline feature is a game-changer for my daily commute!"
+                    </p>
+                    <p class="testimonial-name" id="testimonial-name">Sarah Johnson</p>
+                    <p class="testimonial-role" id="testimonial-role">Music Enthusiast</p>
+                </div>
+
+                <button class="carousel-btn carousel-btn-prev" id="prev-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="carousel-btn carousel-btn-next" id="next-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+
+                <div class="carousel-dots" id="carousel-dots">
+                    <button class="dot active" data-index="0"></button>
+                    <button class="dot" data-index="1"></button>
+                    <button class="dot" data-index="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18V5l12-2v13"></path>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <circle cx="18" cy="16" r="3"></circle>
+                        </svg>
+                        <span class="logo-text">Musi</span>
+                    </div>
+                    <p class="footer-description">
+                        Your ultimate music streaming experience.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-heading">Communities</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">For Artists</a></li>
+                        <li><a href="#">Developers</a></li>
+                        <li><a href="#">Brands</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-heading">Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Gift</a></li>
+                        <li><a href="#">Web Player</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <a href="#">Legal</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">About Ads</a>
+                </div>
+                <p class="footer-copyright">© 2025 Musi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

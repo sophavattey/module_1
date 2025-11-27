@@ -1,9 +1,9 @@
 # Module 1 - Assignment - Music Streaming Landing Page
 
-**Created by:** Nou Sophavattey
+## **Created by:** Nou Sophavattey
 
 ## Live Demo
-[Live Demo Link - GitHub Pages]()
+[Live Demo Link - GitHub Pages](https://sophavattey.github.io/module_1/)
 
 ## Screenshots
 
@@ -16,8 +16,10 @@
 ##  Implemented Features
 
 - Fade transitions for testimonial text
+- Responsive for desktop and mobile screen
 - Sticky Navbar
-- Auto-play carousel (pauses on hover)
+- Hamburger menu
+- Auto-play carousel
 - Active state indicators for carousel dots
 - Gradient backgrounds for feature cards
 - Professional color scheme and typography
